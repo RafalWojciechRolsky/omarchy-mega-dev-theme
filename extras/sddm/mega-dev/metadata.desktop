@@ -1,0 +1,7 @@
+[SddmGreeterTheme]
+Name=Mega Dev
+Description=Pixel-art mega.dev login theme, sharp corners and terminal black
+Author=Rafal Wojciech Rolsky
+Type=sddm-theme
+Version=1.0
+QtVersion=6

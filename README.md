@@ -26,6 +26,28 @@ Cycle the bundled wallpapers with:
 omarchy theme bg next
 ```
 
+### Full installation, two ways
+
+The base theme is only part of the experience. Icons, corner/GTK hooks,
+screensaver branding, the SDDM login theme, and the Plymouth boot screen are
+optional extras that Omarchy does not install automatically.
+
+**With an agent** - point your agent at this repository and ask it to install
+the theme. `SKILL.md` describes the installation declaratively: goal states
+to reach, verification per step, traps to avoid, and where it must ask you
+first. Machines differ, and the skill tells the agent how to adapt instead
+of replaying commands blindly.
+
+**By hand** - clone this repository and run:
+
+```bash
+./install.sh
+```
+
+The script covers the standard case: installs everything user-level, then
+asks before each sudo-requiring extra. Every replaced file is backed up with
+a timestamp. See `extras/README.md` for manual steps and rollback.
+
 ## What the base theme includes
 
 - `colors.toml` with the black/red/blue/yellow palette

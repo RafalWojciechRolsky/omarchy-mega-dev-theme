@@ -59,6 +59,54 @@ chmod +x ~/.config/omarchy/hooks/theme-set.d/21-mega-dev-gtk
 omarchy theme set mega-dev
 ```
 
+## Screensaver branding
+
+Omarchy renders `~/.config/omarchy/branding/screensaver.txt` with terminal
+text effects when the screensaver runs. The stock file shows the Omarchy
+wordmark. `extras/branding/screensaver.txt` carries the Mega Dev pixel
+wordmark, converted pixel-perfectly from the theme logo.
+
+```bash
+cp ~/.config/omarchy/branding/screensaver.txt ~/.config/omarchy/branding/screensaver.txt.bak
+cp extras/branding/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+```
+
+Test it with `omarchy-launch-screensaver` and press any key to exit.
+
+## SDDM login theme
+
+`extras/sddm/mega-dev` is a pixel-art login theme for SDDM: pure black
+background, the Mega Dev wordmark, sharp-corner password box and a pixel
+padlock. Install it system-wide with:
+
+```bash
+sudo extras/sddm/install.sh
+```
+
+The script copies the theme to `/usr/share/sddm/themes/mega-dev` and selects
+it through `/etc/sddm.conf.d/zz-mega-dev-theme.conf`. Preview without logging
+out:
+
+```bash
+sddm-greeter-qt6 --test-mode --theme /usr/share/sddm/themes/mega-dev
+```
+
+Revert to the stock Omarchy login theme:
+
+```bash
+sudo rm /etc/sddm.conf.d/zz-mega-dev-theme.conf
+```
+
+## Plymouth boot screen
+
+The theme's `unlock.png` doubles as the boot-screen logo. Omarchy can apply
+it, with the theme's background and foreground colors, to the Plymouth boot
+and disk-encryption password screen:
+
+```bash
+sudo omarchy-plymouth-set-by-theme mega-dev
+```
+
 ## License note
 
 `Mega-Dev-Dark` contains modified icons derived from the GPL-3.0-licensed Yaru
