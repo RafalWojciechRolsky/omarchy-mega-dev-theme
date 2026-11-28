@@ -6,8 +6,6 @@ red print-registration marks, and sparse blue/yellow signal accents.
 
 This is a fan-made theme. It is not affiliated with or endorsed by mega.dev.
 
-![Mega Dev preview](preview.png)
-
 ## Gallery
 
 ![Desktop with Zed and btop over the Mega Dev Grid wallpaper](docs/screenshots/desktop-grid.webp)
