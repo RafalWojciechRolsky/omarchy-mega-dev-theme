@@ -12,6 +12,11 @@ This is a fan-made theme. It is not affiliated with or endorsed by mega.dev.
 
 ```bash
 omarchy theme install https://github.com/RafalWojciechRolsky/omarchy-mega-dev-theme
+```
+
+The install command applies the theme. If you only need to re-apply it later:
+
+```bash
 omarchy theme set mega-dev
 ```
 
