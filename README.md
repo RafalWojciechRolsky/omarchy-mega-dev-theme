@@ -8,6 +8,28 @@ This is a fan-made theme. It is not affiliated with or endorsed by mega.dev.
 
 ![Mega Dev preview](preview.png)
 
+## Gallery
+
+![Desktop with Zed and btop over the Mega Dev Grid wallpaper](docs/screenshots/desktop-grid.webp)
+
+![Desktop with btop in the Mega Dev palette](docs/screenshots/desktop-btop.webp)
+
+The three bundled wallpapers:
+
+![Mega Dev Grid](backgrounds/01-mega-dev-grid.png)
+![Mega Dev Rethink](backgrounds/02-mega-dev-rethink.png)
+![Mega Dev Field](backgrounds/03-mega-dev-field.png)
+
+The full-experience extras reach further than the desktop. The Plymouth boot
+screen and the SDDM login theme use the pixel wordmark from `unlock.png`:
+
+![Mega Dev unlock wordmark](preview-unlock.png)
+
+and the screensaver sign is the same wordmark as terminal-native ASCII blocks:
+
+![Mega Dev screensaver sign](docs/screenshots/screensaver.png)
+
+
 ## Install
 
 ```bash
@@ -78,6 +100,20 @@ Omarchy filters files that can execute code when a theme is installed from a
 repository. In particular, a shipped `hyprland.lua` is not staged. For that
 reason this repository does not depend on custom Lua. Sharp corners are an
 optional hook instead.
+
+## Contributing
+
+Issues and pull requests are welcome. If something in the theme reads wrong on
+your machine - a color with too little contrast, a shell override that broke
+after an Omarchy update, a wallpaper crop that misbehaves on ultrawide - open
+an issue or send a PR.
+
+One piece is deliberately missing and up for grabs: mega.dev has an animated
+intro, and this theme does not. If you want to build a boot intro in the mega.dev
+spirit - pixel typography, halftone, black and red - the Plymouth theme in
+`extras/` and the wordmark assets are a starting point. Note that Omarchy does
+not stage video files or Lua from theme repositories, so an intro would live
+in `extras/` with install instructions like the other optional pieces.
 
 ## License
 
