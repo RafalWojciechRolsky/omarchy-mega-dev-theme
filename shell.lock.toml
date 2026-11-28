@@ -1,0 +1,14 @@
+[lock]
+# mega.dev: raw terminal lock. Gray idle border, blue while authenticating
+# (the site's focus color), red on error, blue text selection.
+background       = "#000000"
+background-alpha = 0.85
+text             = "#f2f2ee"
+placeholder      = "#5f5f68"
+text-error       = "#ff0000"
+border           = "#2f2f2f"
+border-active    = "#4f4fff"
+border-error     = "#ff0000"
+border-alpha     = 1.0
+selection        = "#0000ff"
+selection-alpha  = 0.8

@@ -1,0 +1,42 @@
+#!/bin/bash
+# Apply mega-dev black GTK colors (matching the wallpaper black) while the
+# mega-dev theme is active, and remove them when switching to any other theme.
+set -u
+
+[[ ${OMARCHY_THEME_HEADLESS:-0} == "1" ]] && exit 0
+
+THEME_NAME="${1:-}"
+STATE_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/omarchy"
+MARKER="$STATE_DIR/mega-dev-gtkcss"
+GTK3="$HOME/.config/gtk-3.0/gtk.css"
+GTK4="$HOME/.config/gtk-4.0/gtk.css"
+
+write_css() {
+  mkdir -p "$HOME/.config/gtk-3.0" "$HOME/.config/gtk-4.0"
+  # colors from mega-dev colors.toml: background #050505, darker #000000,
+  # foreground #f2f2ee
+  for f in "$GTK3" "$GTK4"; do
+    cat >"$f" << 'CSS'
+/* mega-dev theme: black window background matching the wallpaper */
+@define-color window_bg_color #050505;
+@define-color window_fg_color #f2f2ee;
+@define-color view_bg_color #050505;
+@define-color view_fg_color #f2f2ee;
+@define-color sidebar_bg_color #000000;
+@define-color sidebar_fg_color #f2f2ee;
+@define-color headerbar_bg_color #000000;
+@define-color headerbar_fg_color #f2f2ee;
+CSS
+  done
+}
+
+if [[ $THEME_NAME == "mega-dev" ]]; then
+  write_css
+  mkdir -p "$STATE_DIR"
+  touch "$MARKER"
+  nautilus -q >/dev/null 2>&1 || true
+elif [[ -f $MARKER ]]; then
+  rm -f "$MARKER"
+  rm -f "$GTK3" "$GTK4"
+  nautilus -q >/dev/null 2>&1 || true
+fi

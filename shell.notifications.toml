@@ -1,0 +1,8 @@
+[notifications]
+# mega.dev: black plate, red action-color border, yellow countdown signal.
+background       = "#000000"
+background-alpha = 1.0
+text             = "#f2f2ee"
+border           = "#ff0000"
+border-alpha     = 1.0
+countdown        = "#ffff00"

@@ -1,0 +1,12 @@
+[polkit]
+# mega.dev: same language as the lock screen - blue focus accent, red errors.
+background       = "#000000"
+background-alpha = 1.0
+text             = "#f2f2ee"
+text-error       = "#ff0000"
+border           = "#2f2f2f"
+border-error     = "#ff0000"
+border-alpha     = 1.0
+scrim            = "#000000"
+scrim-alpha      = 0.5
+accent           = "#4f4fff"

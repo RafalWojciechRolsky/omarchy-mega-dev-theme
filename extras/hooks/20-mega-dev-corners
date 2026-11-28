@@ -1,0 +1,26 @@
+#!/bin/bash
+# Automatically enable sharp window corners for mega-dev and restore the
+# previous corner mode when switching back to any other theme.
+set -u
+
+[[ ${OMARCHY_THEME_HEADLESS:-0} == "1" ]] && exit 0
+
+THEME_NAME="${1:-}"
+STATE_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/omarchy"
+MARKER="$STATE_DIR/mega-dev-prev-corners"
+
+if [[ $THEME_NAME == "mega-dev" ]]; then
+  current=$(omarchy-hyprland-corners 2>/dev/null || echo "theme")
+  if [[ $current != "sharp" ]]; then
+    mkdir -p "$STATE_DIR"
+    printf '%s\n' "$current" >"$MARKER"
+    omarchy-hyprland-corners sharp >/dev/null 2>&1 || true
+  fi
+elif [[ -f $MARKER ]]; then
+  prev=$(<"$MARKER")
+  rm -f "$MARKER"
+  case $prev in
+    theme|rounded|sharp) omarchy-hyprland-corners "$prev" >/dev/null 2>&1 || true ;;
+    *) omarchy-hyprland-corners theme >/dev/null 2>&1 || true ;;
+  esac
+fi

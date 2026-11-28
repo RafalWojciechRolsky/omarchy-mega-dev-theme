@@ -1,0 +1,7 @@
+[image-picker]
+# mega.dev: red frame marks the chosen slice, like print registration marks.
+text                    = "#f2f2ee"
+selected-border         = "#ff0000"
+selected-border-alpha   = 1.0
+unselected-border       = "#f2f2ee"
+unselected-border-alpha = 0.28

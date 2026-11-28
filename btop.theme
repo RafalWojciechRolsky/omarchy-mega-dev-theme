@@ -1,0 +1,66 @@
+# mega.dev btop: monochrome instrument panel with RGB signal colors.
+# Graphs run in grayscale; red means hot, blue is network, yellow warns.
+
+theme[main_bg]="#050505"
+theme[main_fg]="#f2f2ee"
+theme[title]="#fafafa"
+theme[hi_fg]="#ff0000"
+theme[selected_bg]="#0000ff"
+theme[selected_fg]="#ffffff"
+theme[inactive_fg]="#5f5f68"
+theme[graph_text]="#d9d9d4"
+theme[meter_bg]="#1b1b1b"
+theme[proc_misc]="#d9d9d4"
+
+# Hairline monochrome boxes, like the site's 1px plates.
+theme[cpu_box]="#4a4a52"
+theme[mem_box]="#4a4a52"
+theme[net_box]="#4a4a52"
+theme[proc_box]="#4a4a52"
+theme[div_line]="#2f2f2f"
+
+# Temperature: green to yellow to red, the site's signal triad.
+theme[temp_start]="#4ade80"
+theme[temp_mid]="#ffff00"
+theme[temp_end]="#ff0000"
+
+# CPU: grayscale ramp ending in red when hot.
+theme[cpu_start]="#71717a"
+theme[cpu_mid]="#d9d9d4"
+theme[cpu_end]="#ff0000"
+
+# Memory meters in grayscale with red pressure.
+theme[free_start]="#5f5f68"
+theme[free_mid]="#a6a6af"
+theme[free_end]="#fafafa"
+theme[cached_start]="#5f5f68"
+theme[cached_mid]="#a6a6af"
+theme[cached_end]="#d9d9d4"
+theme[available_start]="#ffff00"
+theme[available_mid]="#ff5a00"
+theme[available_end]="#ff0000"
+theme[used_start]="#4ade80"
+theme[used_mid]="#ffff00"
+theme[used_end]="#ff0000"
+
+# Network in mega blue.
+theme[download_start]="#0000ff"
+theme[download_mid]="#4f4fff"
+theme[download_end]="#7a7aff"
+theme[upload_start]="#4f4fff"
+theme[upload_mid]="#7a7aff"
+theme[upload_end]="#b7b7ff"
+
+# Processes: grayscale ramp.
+theme[process_start]="#71717a"
+theme[process_mid]="#a6a6af"
+theme[process_end]="#fafafa"
+
+theme[gradient_color_0]="#050505"
+theme[gradient_color_1]="#1b1b1b"
+theme[gradient_color_2]="#2f2f2f"
+theme[gradient_color_3]="#5f5f68"
+theme[gradient_color_4]="#71717a"
+theme[gradient_color_5]="#f2f2ee"
+theme[gradient_color_6]="#d9d9d4"
+theme[gradient_color_7]="#fafafa"

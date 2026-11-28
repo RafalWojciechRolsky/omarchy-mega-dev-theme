@@ -1,0 +1,14 @@
+[menu]
+# Same inverse-video selection as the launcher: white row, black text.
+background                = "#000000"
+background-alpha          = 1.0
+text                      = "#f2f2ee"
+border                    = "#2f2f2f"
+border-alpha              = 1.0
+scrim                     = "#000000"
+scrim-alpha               = 0.5
+selected-background       = "#fafafa"
+selected-background-alpha = 1.0
+selected-text             = "#000000"
+selected-border           = "#fafafa"
+selected-border-alpha     = 1.0

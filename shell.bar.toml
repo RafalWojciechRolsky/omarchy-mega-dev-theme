@@ -1,0 +1,5 @@
+[bar]
+background = "#000000"
+background-alpha = 1.0
+text = "#f2f2ee"
+active = "#ff0000"
